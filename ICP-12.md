@@ -1,1 +1,19 @@
-Welcome to the ICP-12 wiki!
+### Introduction
+Create an in class project (ICP 12). For the first portion of the in class project, it is to create a motion detector using a Motion Sensor to receive signal when an object passes by (detecting body heat) and when a signal occur send an output to a mobile phone via Bluetooth and make a led light turn on while object is in view. The component that were needed to complete this in class project portion were a Motion Sensor, LED light, Arduino, Bluetooth, android phone and App Inventor. The last portion for this in class project were to create a lie detector using a Heartbeat Sensor. When the user heartbeat goes above (the set limit) a blue LED light will turn on until the user's heartbeat drop below the set limit. While the user's heartbeat are lower the set limit a green LED light will be lit. To complete this in class project we used two LED green and blue, Arduino, and a Heartbeat Sensor.
+
+### Objective
+The objective of this in class project (ICP 12) is to integrate what was learned in previous section and create something useful. The first objective were to create a motion detector that allow the user to be notify when someone is in range of the Sensor and is triggering the sensor. The second part deal with trying to catch a liar using a lie detector simulator. 
+
+### Approach/Method
+The approach we used to complete both portion of this in class project is first to complete one task before starting the other task. We started with creating a motion detector using the Motion Sensor and make the LED light turn on whenever we came close to the Motion Sensor. We added codes in Arduino to activate our LED light and Motion Sensor. Once we manage to successfully have the motion detector running, we than started to transmit data receiving from our Motion Sensor and passes it to our mobile application using MIT App Inventor.
+
+### Workflow
+
+### Circuit Diagram
+
+### Parameter
+
+### Evaluation/Discussion
+
+
+### Conclusion
