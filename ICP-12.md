@@ -1,9 +1,8 @@
-
-
 ### Motion Sensor Video
 https://www.youtube.com/watch?v=kWm3zGTm_Fc&feature=youtu.be
 
 ### Motion Sensor Sources Code
+https://github.com/Sang-Ly/ICP-12/blob/master/sketch_apr12a_motion_sensor.ino
 
 ### Lie Detector Video
 https://www.youtube.com/watch?v=D4WltevOb48&feature=youtu.be
