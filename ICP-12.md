@@ -36,8 +36,10 @@ This is how to connect our two LED
 <a href="http://tinypic.com?ref=35klk53" target="_blank"><img src="http://i63.tinypic.com/35klk53.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Parameter
+The parameter we had to include in this in class project were the Motion Sensor, LED light, Arudino, Bluetooth, MIT App Inventor and mobile phone for our first portion of the assignment. For our second portion of the assignment we used and included the Pulse Sensor, two LED lights, and Arudino.
 
 ### Evaluation/Discussion
-
+As a team we decided it was best to work on one task of the first portion and get it to fully functional before adding more component to the first portion of the assignment. The same mindset when we approached the second portion of the assignment. We simply activate both the led and motion detector using Arudino code and later integrate in MIT App Inventor, so we could transmit data to our mobile phone. And for our second portion of the assignment we activate our pulse sensor and two led lights using Arudino. Afterward, we set a limit when the blue led should turn on and when the green led should turn on.
 
 ### Conclusion
+Conclusion for the in class project (ICP 12) we manage to fully complete both in class project: motion detector and transfer notification to mobile application and we created a lie detector using the aid of Arudino with pulse sensor and two led. 
