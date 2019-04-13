@@ -25,6 +25,10 @@ Circuit Diagram for Motion Detector
 This is how we connect our Motion Sensor with Arudino
 <a href="http://tinypic.com?ref=24o7zab" target="_blank"><img src="http://i68.tinypic.com/24o7zab.png" border="0" alt="Image and video hosting by TinyPic"></a>
 This is how we connect our LED light and Bluetooth 
+<a href="http://tinypic.com?ref=286u360" target="_blank"><img src="http://i64.tinypic.com/286u360.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=15q2906" target="_blank"><img src="http://i68.tinypic.com/15q2906.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+LIE DETECTOR
 
 
 ### Parameter
