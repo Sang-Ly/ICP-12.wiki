@@ -10,6 +10,9 @@ The approach we used to complete both portion of this in class project is first 
 ### Workflow
 The workflow of the first portion of the in class project were straight forward. We started assembling the Motion Sensor and LED lights and activate them with Arudino code. Follow that, we used MIT App Inventor to allow us to transmit data from Arduino to our mobile phone. For the second portion of the in class project, we used a similar method of the previous assignment to connect our Heartbeat Sensor and LED lights. We used Arudino code to activate our sensor and lights.
 
+MIT APP INVENTOR
+<a href="http://tinypic.com?ref=34ffrkj" target="_blank"><img src="http://i64.tinypic.com/34ffrkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ### Circuit Diagram
 
 ### Parameter
