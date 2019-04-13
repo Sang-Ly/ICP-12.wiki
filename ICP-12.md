@@ -13,6 +13,9 @@ The workflow of the first portion of the in class project were straight forward.
 MIT APP INVENTOR
 <a href="http://tinypic.com?ref=34ffrkj" target="_blank"><img src="http://i64.tinypic.com/34ffrkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
+MOBILE PHONE
+<a href="http://tinypic.com?ref=viof37" target="_blank"><img src="http://i63.tinypic.com/viof37.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ### Circuit Diagram
 
 ### Parameter
