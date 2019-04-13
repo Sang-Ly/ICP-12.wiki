@@ -16,7 +16,16 @@ MIT APP INVENTOR
 MOBILE PHONE
 <a href="http://tinypic.com?ref=viof37" target="_blank"><img src="http://i63.tinypic.com/viof37.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
+HEARTBEAT 
+<a href="http://tinypic.com?ref=10p0nk6" target="_blank"><img src="http://i66.tinypic.com/10p0nk6.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ### Circuit Diagram
+Circuit Diagram for Motion Detector
+<a href="http://tinypic.com?ref=2eajoep" target="_blank"><img src="http://i66.tinypic.com/2eajoep.png" border="0" alt="Image and video hosting by TinyPic"></a>
+This is how we connect our Motion Sensor with Arudino
+<a href="http://tinypic.com?ref=20b048m" target="_blank"><img src="http://i66.tinypic.com/20b048m.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+This is how we connect our LED light and Bluetooth 
+
 
 ### Parameter
 
